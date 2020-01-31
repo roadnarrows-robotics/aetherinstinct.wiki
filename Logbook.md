@@ -11,11 +11,11 @@ As an alternative, I propose a disassociation of pure intellect from specific
 incarnations, whether human, raven, or octopus.
 
 With a competent pure intellect, domain specific intelligence should be 
-readily accessible. In fact, the ability of adding domain expertise will be
-used as a validation of the design of the pure intellect.  
+readily accessible. In fact, the ease of adding domain expertise will be
+used as a validation of the design and implementation of the pure intellect.  
 
-This will be my guiding framework for future AGI work. Figure 1 is that
-framework at the highest, 50,000 foot view.
+This will be my guiding framework for future AGI work. Figure 1 illustrates
+that framework at the 50,000 foot view.
 
 ### Terms
 
@@ -25,7 +25,7 @@ API | Artificial Platonic Intelligence
 EPI | Embodied Platonic Intelligence
 ADI | Artificial Domain Intelligence
 EDI | Embodied Domain Intelligence
-ADI.H.Sapiens | Homo Sapiens specific ADI
+A.Sapiens | Artificial (Homo) Sapiens specific ADI
 
 ## Artificial Platonic Intelligence
 So what is a pure intellect? I am going to use the philosophy of
