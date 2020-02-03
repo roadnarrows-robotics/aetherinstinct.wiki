@@ -1,20 +1,30 @@
 # AI Logbook
+![API][robot-sw] ![EPI][robot-hw]
+
+Artificial General Intelligence.
+
 My collection of concepts, ideas, design approaches, and stream of conscious
 core dumps are captured here. 
 
+My overarching approach to Artificial General Intelligence (AGI) will solely use
+deep Artificial Neural Networks (NN). I'll take inspiration from philosophy,
+evolution, and neural science.
+And of course, take advantage of the great advancements in deep learning.
+
 # 2020.01.31
-In the development Artificial General Intelligence (AGI), I feel that
+In the development of Artificial General Intelligence, I feel that
 the majority of AI researchers and commentators
 are actually confabulating intelligence as equivalent to human intelligence.
 A pre-Copernican set of memories imprinted in our chauvinistic DNA.
-As an alternative, I propose a disassociation of pure intellect from specific
-incarnations, whether human, raven, or octopus.
+As an alternative, I propose a disassociation of the pure intellect from
+specific incarnations, whether human, raven, octopus, or robot.
 
 With a competent pure intellect, domain specific intelligence should be 
-readily accessible. In fact, the ease of adding domain expertise will be
-used as a validation of the design and implementation of the pure intellect.  
+readily learned. In fact, the ease of adding domain expertise
+will be used to validate the design and implementation of the
+pure intellect.  
 
-This will be my guiding framework for future AGI work. Figure 1 illustrates
+This will be my guiding framework for future AGI work. _Figure 1_ illustrates
 that framework at the 50,000 foot view.
 
 ### Terms
@@ -26,23 +36,144 @@ EPI | Embodied Platonic Intelligence
 ADI | Artificial Domain Intelligence
 EDI | Embodied Domain Intelligence
 A.Sapiens | Artificial (Homo) Sapiens specific ADI
+E.Sapiens | Embodied (Homo) Sapiens specific EDI (android)
+AV | Autonomous Vehicle ADI and EDI
 
 ## Artificial Platonic Intelligence
-So what is a pure intellect? I am going to use the philosophy of
+So what is a abstract pure intellect? I am going to use the philosophy of
 Platonic Idealism as a starting point. Something that exists in of itself,
 not requiring physical construct nor human invention.
 Many mathematicians are Platonic.
+Ideas that belong to the big **U** rather than the little **u**.
 
-* Boolean Algebra
-* Arithmetic 
-* First Order Predicate
-* Context Free Languages
-* Abstract Contextual Language
-* Practical Physics
-* Practical Geometry
+### Base Competencies
+So what core areas of competencies should an API possess?
+I believe a starting minimum set of nearly instinctual competencies
+should include the foci listed in _Table 1_. Expect the list to be fluid.
 
-* Vision Principles
-* Audio Principles
+<table>
+  <tr>
+    <th align=left>Focus</th>
+    <th align=left>Symbols, Relations, Operations, Functions, Expressions</th>
+  </tr>
+  <tr>
+    <td>Boolean Algebra</td>
+    <td>
+      0 1 F T &and; &or; &oplus; &not; &rarr; &equiv; ( ) =
+      &nbsp; x,y &#x2208; {0,1}<br>
+      x&and;y &nbsp; x&or;y &nbsp; &not;x<br>
+      x &and; 1 = x;
+      &nbsp; x &or; 0 = x;
+      &nbsp; x &and; y = &not;(&not;x &or; &not;y);
+      &nbsp; x &rarr; y = &not;x &or; y;
+    </td>
+  </tr>
+  <tr>
+    <td>Arithmetic</td>
+    <td>
+      &#x211a; + - &times; &divide; / ( ) = &nbsp; x,y,z &#x2208; &#x211a;<br>
+      x+y &nbsp; x-y &nbsp; x&times;y &nbsp; x&divide;y<br>
+      x + 0 = x;
+      &nbsp;x * 1 = x;
+      &nbsp;x * 0 = 0;
+      &nbsp;x &times; (y + z) = x &times; y + x &times; z;
+    </td>
+  </tr>
+  <tr>
+    <td>Simple Algebra</td>
+    <td>
+      rate &times; time = distance;
+      &nbsp; F<sub>s</sub> = k <i>x</i>;
+      &nbsp; &mu; = (&Sigma;<sup>N</sup><sub>1</sub> n<sub>k</sub>) / N;
+    </td>
+  </tr>
+  <tr>
+    <td>First-order Logic</td>
+    <td>
+      &forall; &exist; &rarr; &harr; &and; &or; &not; ( ) [ ] <br>
+      P(x) Q(x,y) P<sup>n</sup><sub>0</sub>(x)
+      f<sub>1</sub>(x,y) g(x)<br>
+      &forall;x P(x) &rarr; Q(x);
+      &nbsp; P(Socrates) &rarr; Q(Socrates);
+    </td>
+  </tr>
+  <tr>
+    <td>Context Free Grammar</td>
+    <td>
+    G = (V, &Sigma;, R, S)<br>
+    L(G) = {w &#x2208; &Sigma;<sup>*</sup>: S &#8658;<sup>*</sup> w}<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Probability</td>
+    <td>
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2 align=center><i>Table 1: Base Foci</i></td>
+  </tr>
+</table>
+
+Again, the competencies will be derived from NNs (biologically inspired),
+not from any crafted rule-based system.
+
+Although semantics and reasoning are the ultimate goal for an API,
+I believe meaning and understanding will emerge from higher level foci,
+and perhaps require embodiment. 
+However, the base processing should operate at the syntactic symbol and rules
+level, not simply pattern matching over a limited time window.
+That is, the base foci are generative,
+and are only limited by memory and computation time,
+
+#### Boolean Algebra
+
+### Reasoning Competencies
+<table>
+  <tr>
+    <th align=left>Focus</th>
+    <th align=left>Synopsis</th>
+  </tr>
+  <tr>
+    <td>Context Senitive Grammar</td>
+    <td>
+    G = (N, &Sigma;, P, S)<br>
+    L(G) = {w &#x2208; &Sigma;<sup>*</sup>: S &#8658;<sup>*</sup> w}<br>
+    C  Python
+    </td>
+  </tr>
+  <tr>
+    <td>Abstract Natural Language</td>
+    <td>
+    L<sup>P</sup>(C<sup>P</sup><sub>i</sub>) &rarr;
+    I<sup>P</sup><sub>i</sub><br>
+    L<sup>-Q</sup>(I<sup>P*</sup><sub>j</sub>) &rarr;
+    C<sup>Q</sup><sub>j</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>Deduction, Induction, Eduction</td>
+    <td>
+    </td>
+  </tr>
+  <tr>
+    <td>Practical Physics</td>
+    <td>
+    let go of an object at it falls until it hits enough of somethings<br>
+    put a hot thing in a cold place and the hot thing gets colder<br>
+    push a thing and it resists the push
+    </td>
+  </tr>
+  <tr>
+    <td>Practical Geometry</td>
+    <td>
+    a bigger thing cannot be put into a smaller thing unless it is squished<br>
+    a roundish thing has no points
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2 align=center><i>Table 1: Reasoning Foci</i></td>
+  </tr>
+</table>
 
 ## Embodied Platonic Intelligence
 To actualize an Artificial Platonic Intelligence a physical
@@ -54,12 +185,19 @@ anyone is there to witness the event. The embedding
 * Memory
 * Communication Channels
 * Console Interface
-* Web Interface
+* Internet Interface
+
+* Vision Principles
+* Audio Principles
 
 ## Artificial Domain Intelligence
 * A.H
 
 ## Embodied Domain Intelligence
+
+foci
+code book
+language
 
 API:
 Artificial Platonic Intelligence
@@ -68,3 +206,7 @@ Applied
 
 Artificial Domain Intelligence
 Ariticial H.Sapien Intelligence
+
+<!-- ref -->
+[robot-sw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatSw.png
+[robot-hw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatLegged.png
