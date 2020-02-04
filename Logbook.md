@@ -6,22 +6,34 @@ Artificial General Intelligence.
 My collection of concepts, ideas, design approaches, and stream of conscious
 core dumps are captured here. 
 
-My overarching approach to Artificial General Intelligence (AGI) will solely use
-deep Artificial Neural Networks (NN). I'll take inspiration from philosophy,
-evolution, and neural science.
-And of course, take advantage of the great advancements in deep learning.
+My overarching approach to Artificial General Intelligence (AGI) will be to
+solely use deep Artificial Neural Networks (NN).
+I'll take inspiration from philosophy, evolution, and biological neural science.
+And of course, I'll take advantage of the great advancements in deep learning.
 
 # 2020.01.31
 In the development of Artificial General Intelligence, I feel that
-the majority of AI researchers and commentators
-are actually confabulating intelligence as equivalent to human intelligence.
+the majority of AI researchers, experts, and commentators
+are actually confabulating human intelligence as being equivalent with
+the concept of an abstract, pure intelligence.
 A pre-Copernican set of memories imprinted in our chauvinistic DNA.
+This '_equivalence_' distorts approaches to AGI, perhaps missing the 
+questions of '_what is intelligence?_'.
+Moreover, most implementations in AI are shallow pattern recognition systems,
+as impressive as they are, with no understanding of the results
+produce. Try these questions with an AI:
+
+* Why do you think that is a cat?
+* How confident are you that you have the right-of-way?
+* Do you know when you are out of your league?
+* Why do we drive on parkways and park on driveways?
+
 As an alternative, I propose a disassociation of the pure intellect from
 specific incarnations, whether human, raven, octopus, or robot.
 
 With a competent pure intellect, domain specific intelligence should be 
 readily learned. In fact, the ease of adding domain expertise
-will be used to validate the design and implementation of the
+will be excellent metrics to validate the design and implementation of the
 pure intellect.  
 
 This will be my guiding framework for future AGI work. _Figure 1_ illustrates
@@ -40,11 +52,11 @@ E.Sapiens | Embodied (Homo) Sapiens specific EDI (android)
 AV | Autonomous Vehicle ADI and EDI
 
 ## Artificial Platonic Intelligence
-So what is a abstract pure intellect? I am going to use the philosophy of
+So what is a abstract, pure intellect? I am going to use the philosophy of
 Platonic Idealism as a starting point. Something that exists in of itself,
 not requiring physical construct nor human invention.
 Many mathematicians are Platonic.
-Ideas that belong to the big **U** rather than the little **u**.
+These ideas belong to the big **U** rather than the little **u**.
 
 ### Base Competencies
 So what core areas of competencies should an API possess?
@@ -107,10 +119,13 @@ should include the foci listed in _Table 1_. Expect the list to be fluid.
   <tr>
     <td>Probability</td>
     <td>
+    (&Omega;, &#x2131;, P)<br>
+    P(E) = &Sigma;<sub>x&#x2208;E</sub>f(x)<br>
+    P(H|E) = (P(H) &times; P(E|H)) / P(E)
     </td>
   </tr>
   <tr>
-    <td colspan=2 align=center><i>Table 1: Base Foci</i></td>
+    <td colspan=2 align=center><i>Table 1: API Base Competencies</i></td>
   </tr>
 </table>
 
@@ -125,29 +140,31 @@ level, not simply pattern matching over a limited time window.
 That is, the base foci are generative,
 and are only limited by memory and computation time,
 
-#### Boolean Algebra
-
 ### Reasoning Competencies
+Build on top of the base competencies will be capabilities of reasoning.
+With reasoning, AGI meaning will begin to emerge in the API.
+At least a synthetic mimic.
+
+RDK chinese no soul, zombie ref here.
+
 <table>
   <tr>
     <th align=left>Focus</th>
-    <th align=left>Synopsis</th>
+    <th align=left>Grammar, Language, Practical</th>
   </tr>
   <tr>
     <td>Context Senitive Grammar</td>
     <td>
     G = (N, &Sigma;, P, S)<br>
     L(G) = {w &#x2208; &Sigma;<sup>*</sup>: S &#8658;<sup>*</sup> w}<br>
-    C  Python
+    UTF-U  HTTP/HTML  Bash  C  Python
     </td>
   </tr>
   <tr>
     <td>Abstract Natural Language</td>
     <td>
-    L<sup>P</sup>(C<sup>P</sup><sub>i</sub>) &rarr;
-    I<sup>P</sup><sub>i</sub><br>
-    L<sup>-Q</sup>(I<sup>P*</sup><sub>j</sub>) &rarr;
-    C<sup>Q</sup><sub>j</sub>
+    L<sub>P</sub>(C<sub>P</sub>) &rarr; I<sub>P</sub><br>
+    L<sup>-1</sup><sub>Q</sub>(I<sup>*</sup><sub>P</sub>) &rarr; C<sub>Q</sub>
     </td>
   </tr>
   <tr>
@@ -171,7 +188,7 @@ and are only limited by memory and computation time,
     </td>
   </tr>
   <tr>
-    <td colspan=2 align=center><i>Table 1: Reasoning Foci</i></td>
+    <td colspan=2 align=center><i>Table 2: API Reasoning Competencies</i></td>
   </tr>
 </table>
 
@@ -181,12 +198,41 @@ embodiment is required. Do not confuse this as a counterexample disproving
 Idealism. A falling tree in the woods **does** make a sound regardless if
 anyone is there to witness the event. The embedding 
 
-* Computation
-* Memory
-* Communication Channels
-* Console Interface
-* Internet Interface
+<table>
+  <tr>
+    <th align=left>Hardware</th>
+    <th align=left>Synopsis</th>
+  </tr>
+  <tr>
+    <td>Computation</td>
+    <td>
+    CPUs GPUs TPUs ASICs
+    </td>
+  </tr>
+  <tr>
+    <td>Memory</td>
+    <td>
+    Volatile Non-Volitile Cloud
+    </td>
+  </tr>
+  <tr>
+    <td>Communication Channels</td>
+    <td>
+    IPC  network
+    </td>
+  </tr>
+  <tr>
+    <td>Console Interface</td>
+    <td>
+    UTF-8 terminal
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2 align=center><i>Table 3: EPI Base Embodiment</i></td>
+  </tr>
+</table>
 
+* Internet Interface
 * Vision Principles
 * Audio Principles
 
@@ -198,6 +244,7 @@ anyone is there to witness the event. The embedding
 foci
 code book
 language
+uncountable infinite countable infinite
 
 API:
 Artificial Platonic Intelligence
@@ -206,6 +253,8 @@ Applied
 
 Artificial Domain Intelligence
 Ariticial H.Sapien Intelligence
+
+### API/EPI Development Strategy
 
 <!-- ref -->
 [robot-sw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatSw.png
