@@ -141,16 +141,14 @@ That is, the base foci are generative,
 and are only limited by memory and computation time,
 
 ### Reasoning Competencies
-Build on top of the base competencies will be capabilities of reasoning.
-With reasoning, AGI meaning will begin to emerge in the API.
-At least a synthetic mimic.
-
-RDK chinese no soul, zombie ref here.
+Building on top of the base competencies will be capabilities of reasoning.
+With reasoning, meaning will hopefully begin to emerge in the API.
+At least a synthetic mimic. A p-zombie.
 
 <table>
   <tr>
     <th align=left>Focus</th>
-    <th align=left>Grammar, Language, Practical</th>
+    <th align=left>Grammar, Language, Practical Thinking</th>
   </tr>
   <tr>
     <td>Context Senitive Grammar</td>
@@ -168,23 +166,29 @@ RDK chinese no soul, zombie ref here.
     </td>
   </tr>
   <tr>
-    <td>Deduction, Induction, Eduction</td>
+    <td>Inference
     <td>
+    <i>Deduction</i>: All men are mortal. Freddie K. is a man.
+      Die Freddie die.<br>
+    <i>Induction</i>: One if by land, two if by sea, then three if by space.<br>
+    <i>Abduction</i>: You saw a flying saucer last night over Bob's farm.
+    Bob's is missing. Bob was probably alien abducted.
     </td>
   </tr>
   <tr>
     <td>Practical Physics</td>
     <td>
-    let go of an object at it falls until it hits enough of somethings<br>
-    put a hot thing in a cold place and the hot thing gets colder<br>
-    push a thing and it resists the push
+    Let go of an object and it falls until it hits enough somethings.<br>
+    Put a hot thing in a cold place and the hot thing gets colder.<br>
+    Push a thing and it pushes back.
     </td>
   </tr>
   <tr>
     <td>Practical Geometry</td>
     <td>
-    a bigger thing cannot be put into a smaller thing unless it is squished<br>
-    a roundish thing has no points
+    A bigger thing cannot be put into a smaller thing unless it is squished.<br>
+    A roundish thing has no points.
+    Three lines can make a triangle. 
     </td>
   </tr>
   <tr>
@@ -192,11 +196,31 @@ RDK chinese no soul, zombie ref here.
   </tr>
 </table>
 
+For the Abstract Natural Language focus,
+and I assume also true for the Physics and Geometry foci,
+and innate NN topology (structure) will evolve from design iterations.
+This innate language ability is obvious in nature. Chicks learn their
+song dialects from their bird parents.
+Human children learn their first language with ease, regardless of what
+language is spoken.
+
+The language mapping in the table is place-holder.
+A natural language, whether spoken, written, or other, maps an
+uncountable infinite &alefsym<sub>1</sub> number of context
+to a countable set of symbols &alefsym;<sub>0</sub>.
+Metaphorically, natural language is a book cypher, but where the sender and 
+receiver have (slightly) different books of uncountable infinite contexts.
+And, of course, noise is associated with any communication channel,
+so stir in some ambiguity.
+
 ## Embodied Platonic Intelligence
 To actualize an Artificial Platonic Intelligence a physical
 embodiment is required. Do not confuse this as a counterexample disproving
 Idealism. A falling tree in the woods **does** make a sound regardless if
-anyone is there to witness the event. The embedding 
+anyone is there to witness the event.
+
+### EPI Minimum
+The minimum embodiment is listed in _Table 3_.
 
 <table>
   <tr>
@@ -228,33 +252,90 @@ anyone is there to witness the event. The embedding
     </td>
   </tr>
   <tr>
-    <td colspan=2 align=center><i>Table 3: EPI Base Embodiment</i></td>
+    <td>Internet Interface</td>
+    <td>
+    HTTP HTML
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2 align=center><i>Table 3: EPI Minimum</i></td>
   </tr>
 </table>
 
-* Internet Interface
-* Vision Principles
-* Audio Principles
+### EPI Physical World Sensing
+Also I assume that there are high-level processing concepts associated with
+physical phenomenon available for sensing. The principles are not specific
+to any realized embodiment, but rather are determined by the physics.
+
+<table>
+  <tr>
+    <th align=left>Hardware</th>
+    <th align=left>Synopsis</th>
+  </tr>
+  <tr>
+    <td>Vision Principles</td>
+    <td>
+    Frequncy (wave length) Intensity Phase Polarization
+    </td>
+  </tr>
+  <tr>
+    <td>Audio Principles</td>
+    <td>
+    Frequncy (wave length) Intensity Phase
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2 align=center><i>Table 4: EPI Sensing</i></td>
+  </tr>
+</table>
 
 ## Artificial Domain Intelligence
-* A.H
+Examples:
+* A.Sapiens
+* Ancient greek literature
+* Geology
+* Rules of the road
+* Laws and Justice
+* Stock market
 
 ## Embodied Domain Intelligence
+Examples:
+* E.Sapiens android
+* Robotic manipulator
+* Autonomous vehicle
+* A colossus computer networked to all nuclear missiles.
+(Forbin that would ever happen.)
 
-foci
-code book
-language
-uncountable infinite countable infinite
+## H.Sapiens Domain Intelligence
+A special domain intelligence are _Us_, Homo Sapiens. The wise man.
+So name by, well, _Us_. Wise choice.
+Figure 2 shows a possible representation.
 
-API:
-Artificial Platonic Intelligence
-Abstract Pure Intelligence
-Applied
+So will an A.Sapiens do no evil, only good? Be only moral, never immoral?
+How would such an intelligence obey the Three Laws of Robotics?
 
-Artificial Domain Intelligence
-Ariticial H.Sapien Intelligence
+The answer and problem lies within ourselves.
+There are no rational lines of argument
+that an AI system, with sufficient intelligence and independence of thought,
+will become malicious and dangerous and destructive.
+We humans evolved from violent, social animals with fractured reasoning powers
+and error-prone, partial constructed memories.
+That legacy is still with us.
+We form rape and murder gangs, albeit mostly highly abstracted today.
+Our greatest invention is discovering that our feces can be used as
+projectiles to hurl at _Them_. And _Them_ are legion.
+Two ways of climbing the social, economic, power ladder.
+Climb up or kick those below you.
+The positions on the ladder are all relative.
+
+An AI that understands us will be a good thing.
 
 ### API/EPI Development Strategy
+Boolean
+Arith
+First-order
+add reasoning
+test against adi
 
 <!-- ref -->
 [robot-sw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatSw.png
