@@ -1,5 +1,5 @@
-# Artificial Intelligence
-![Walking and Thinking][walking-brain]
+# Artificial Intelligence Wiki
+![Walking and Thinking][walking-brain]<br>
 I wonder if _Articficial Intelligence_ will someday be perceived as an
 offensive, derogatory term.
 

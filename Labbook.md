@@ -1,5 +1,5 @@
 # AI Laboratory Book
-![API][robot-sw] ![EPI][robot-hw] ![Alive][robot_rnd]
+![API][robot-sw] ![EPI][robot-hw] ![Alive][robot-rnd]
 
 Artificial General Intelligence.
 
@@ -38,6 +38,8 @@ pure intellect.
 
 This will be my guiding framework for future AGI work. _Figure 1_ illustrates
 that framework at the 50,000 foot view.
+![AI Framework][ai-framework]
+<br>_Figure 1. AI Framework_
 
 ### Terms
 
@@ -280,7 +282,13 @@ to any realized embodiment, but rather are determined by the physics.
     </td>
   </tr>
   <tr>
-    <td>Audio Principles</td>
+    <td>Audio Detection Principles</td>
+    <td>
+    Frequncy (wave length) Intensity Phase
+    </td>
+  </tr>
+  <tr>
+    <td>Audio Generation Principles</td>
     <td>
     Frequncy (wave length) Intensity Phase
     </td>
@@ -310,6 +318,8 @@ Embodied Examples:
 A special artificial domain intelligence is _Us_, Homo Sapiens. The wise man.
 So name by, well, _Us_. Wise choice.
 Figure 2 shows a possible representation.
+![A.Sapiens][a.sapiens]
+<br>_Figure 2. A.Sapiens Concept_
 
 So will an A.Sapiens do no evil, only good? Be only moral, never immoral?
 How would such an intelligence obey the Three Laws of Robotics?
@@ -324,8 +334,8 @@ That legacy is still within us.
 We form rape and murder gangs, albeit mostly highly abstracted today.
 Perhaps, and humorously sad, our greatest invention is discovering that our
 feces can be used as projectiles to hurl at _Them_. And _Them_ are legion.
-Two ways of climbing the social, economic, fame, power ladder:
-climb up or kick those below you.
+Two ways of climbing the socioeconomic priviledged power ladder:
+climb up or kick those below.
 The positions on the ladder are all relative.
 
 An AI that understands _Us_ will be a good thing.
@@ -343,34 +353,42 @@ If I reasonably succeed at Boolean AI, then other grammars (e.g. arithmetic)
 should be easier to develop into an narrow AI. I'll concentrate on an
 Arithmetic AI.
 
-Now how to connect the two? First-order logic and simple functions.
-With logic:<br>
-&npsp; +(x,y)  := x + y
-&npsp; eq(x,y) := x == y
-&npsp; &forall; x,y eq(+(x,y), +(y,x))
+Now how to integrate the two narrowand symbolic Boolean and Arithmetic AIs?
+First teach the AI generalize first-order logic, along with simple functions
+Then apply specific relations and functions in logic:
+&nbsp; +(x,y)  := x + y<br>
+&nbsp; Eq(x,y) := x == y<br>
+&nbsp; &forall; x,y Eq(+(x,y), +(y,x))
 
-### Development Order
-And I Gantt stan em.
-* narrow Boolean AI
-* narrow Arithmetic AI
-* first-order logic
-* simple functions
-* generalized grammars
-* uncertainty 
-
-From the above, much infrastructure must also be developed. Terminal I/O and
-simple web access. These are non-AI capabilities at first.
+Much software infrastructure must also be developed. Terminal I/O and
+simple web access. These are non-AI capabilities, at least at first.
 
 API reasoning capabilities are next. However, visual sensing may be also
-required. The embodiment.
+required. A mind requires a body argument.
 
-Along the development time-line, a specific set of ADIs will be used to 
-test the API competencies. If a book reading ADI cannot competently 
-give a synopsis and a Q&amp;A session, then the base API is insufficient.
+Along the development time-line, a specific set of nascent ADIs will be
+developed in parallel.
+These ADIs will serve as an iterative and recursive guide to test 
+and evaluate the API competencies.
+If a novel reading ADI cannot competently 
+give a synopsis and a Q&amp;A session of a target work of fiction,
+then the base API is insufficient.
 Go back to jail. Do not pass go.
+
+### Development Sketch
+And I Gantt stan em.
+1. narrow Boolean AI
+1. narrow Arithmetic AI
+1. first-order logic
+1. simple functions
+1. generalized grammars
+1. uncertainty 
+1. reasoning
 
 
 <!-- ref -->
 [robot-sw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatSw.png
 [robot-hw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatLegged.png
 [robot-rnd]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatRnD.png
+[ai-framework]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/ai-framework.png
+[a.sapiens]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/a-sapiens.png
