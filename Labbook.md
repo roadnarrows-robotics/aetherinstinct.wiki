@@ -1,5 +1,5 @@
-# AI Logbook
-![API][robot-sw] ![EPI][robot-hw]
+# AI Laboratory Book
+![API][robot-sw] ![EPI][robot-hw] ![Alive][robot_rnd]
 
 Artificial General Intelligence.
 
@@ -44,15 +44,15 @@ that framework at the 50,000 foot view.
 Acronym | Expanded
 ------- | --------
 API | Artificial Platonic Intelligence
-EPI | Embodied Platonic Intelligence
+EPI | Embodied (Aritificial) Platonic Intelligence
 ADI | Artificial Domain Intelligence
-EDI | Embodied Domain Intelligence
+EDI | Embodied (Artificial) Domain Intelligence
 A.Sapiens | Artificial (Homo) Sapiens specific ADI
 E.Sapiens | Embodied (Homo) Sapiens specific EDI (android)
-AV | Autonomous Vehicle ADI and EDI
+AV | Autonomous Vehicle EDI
 
 ## Artificial Platonic Intelligence
-So what is a abstract, pure intellect? I am going to use the philosophy of
+So what is an abstract, pure intellect? I am going to use the philosophy of
 Platonic Idealism as a starting point. Something that exists in of itself,
 not requiring physical construct nor human invention.
 Many mathematicians are Platonic.
@@ -92,11 +92,12 @@ should include the foci listed in _Table 1_. Expect the list to be fluid.
     </td>
   </tr>
   <tr>
-    <td>Simple Algebra</td>
+    <td>Simple Function Algebra</td>
     <td>
       rate &times; time = distance;
       &nbsp; F<sub>s</sub> = k <i>x</i>;
-      &nbsp; &mu; = (&Sigma;<sup>N</sup><sub>1</sub> n<sub>k</sub>) / N;
+      &nbsp; &mu; = (&Sigma;<sup>N</sup><sub>1</sub> n<sub>k</sub>) / N;<br>
+      f(x) = y;
     </td>
   </tr>
   <tr>
@@ -155,7 +156,7 @@ At least a synthetic mimic. A p-zombie.
     <td>
     G = (N, &Sigma;, P, S)<br>
     L(G) = {w &#x2208; &Sigma;<sup>*</sup>: S &#8658;<sup>*</sup> w}<br>
-    UTF-U  HTTP/HTML  Bash  C  Python
+    UTF-U  &npsp; HTTP/HTML  &npsp; Bash  &npsp; C  &npsp; Python
     </td>
   </tr>
   <tr>
@@ -187,8 +188,8 @@ At least a synthetic mimic. A p-zombie.
     <td>Practical Geometry</td>
     <td>
     A bigger thing cannot be put into a smaller thing unless it is squished.<br>
-    A roundish thing has no points.
-    Three lines can make a triangle. 
+    A roundish thing has no points.<br>
+    Three lines can make a triangle (or get your coffee faster). 
     </td>
   </tr>
   <tr>
@@ -198,23 +199,23 @@ At least a synthetic mimic. A p-zombie.
 
 For the Abstract Natural Language focus,
 and I assume also true for the Physics and Geometry foci,
-and innate NN topology (structure) will evolve from design iterations.
+an innate NN topology (structure) will evolve from design iterations.
 This innate language ability is obvious in nature. Chicks learn their
 song dialects from their bird parents.
 Human children learn their first language with ease, regardless of what
 language is spoken.
 
-The language mapping in the table is place-holder.
+The language mapping in the table is serves as a place-holder, for now.
 A natural language, whether spoken, written, or other, maps an
-uncountable infinite &alefsym<sub>1</sub> number of context
+uncountable infinite &alefsym;<sub>1</sub> number of contexts
 to a countable set of symbols &alefsym;<sub>0</sub>.
 Metaphorically, natural language is a book cypher, but where the sender and 
 receiver have (slightly) different books of uncountable infinite contexts.
 And, of course, noise is associated with any communication channel,
-so stir in some ambiguity.
+so stir in some more ambiguity.
 
 ## Embodied Platonic Intelligence
-To actualize an Artificial Platonic Intelligence a physical
+To incarnate an Artificial Platonic Intelligence a physical
 embodiment is required. Do not confuse this as a counterexample disproving
 Idealism. A falling tree in the woods **does** make a sound regardless if
 anyone is there to witness the event.
@@ -290,53 +291,86 @@ to any realized embodiment, but rather are determined by the physics.
 </table>
 
 ## Artificial Domain Intelligence
-Examples:
-* A.Sapiens
+Virtual Examples:
+* A.Sapiens (brain in a jar)
 * Ancient greek literature
-* Geology
-* Rules of the road
-* Laws and Justice
-* Stock market
+* Geology data miner 
+* Rules of the road expert
+* Laws and Justice (judge and jury)
+* Stock market manipulation
 
-## Embodied Domain Intelligence
-Examples:
+Embodied Examples:
 * E.Sapiens android
 * Robotic manipulator
 * Autonomous vehicle
 * A colossus computer networked to all nuclear missiles.
 (Forbin that would ever happen.)
 
-## H.Sapiens Domain Intelligence
-A special domain intelligence are _Us_, Homo Sapiens. The wise man.
+### A.Sapiens
+A special artificial domain intelligence is _Us_, Homo Sapiens. The wise man.
 So name by, well, _Us_. Wise choice.
 Figure 2 shows a possible representation.
 
 So will an A.Sapiens do no evil, only good? Be only moral, never immoral?
 How would such an intelligence obey the Three Laws of Robotics?
 
-The answer and problem lies within ourselves.
+The answer and problem, I believe, lies within ourselves.
 There are no rational lines of argument
 that an AI system, with sufficient intelligence and independence of thought,
 will become malicious and dangerous and destructive.
 We humans evolved from violent, social animals with fractured reasoning powers
-and error-prone, partial constructed memories.
-That legacy is still with us.
+and error-prone, partial reconstructed memories.
+That legacy is still within us.
 We form rape and murder gangs, albeit mostly highly abstracted today.
-Our greatest invention is discovering that our feces can be used as
-projectiles to hurl at _Them_. And _Them_ are legion.
-Two ways of climbing the social, economic, power ladder.
-Climb up or kick those below you.
+Perhaps, and humorously sad, our greatest invention is discovering that our
+feces can be used as projectiles to hurl at _Them_. And _Them_ are legion.
+Two ways of climbing the social, economic, fame, power ladder:
+climb up or kick those below you.
 The positions on the ladder are all relative.
 
-An AI that understands us will be a good thing.
+An AI that understands _Us_ will be a good thing.
 
-### API/EPI Development Strategy
-Boolean
-Arith
-First-order
-add reasoning
-test against adi
+## Development Strategy
+The first area to focus my efforts on will be Boolean Algebra. I plan to 
+start with a generalize graph NN. Working memomory (auto-encoders?) will
+be required. Symbolic activiation patterns will need to be verified, not
+simply pattern recognition. Learning will be reinforced. Most likely
+through a generative adversarial network. I am skeptical of back-proprogation 
+approaches to neuron weight adjustments, so while developing a Boolean AI,
+I will also play with NN learning. NN specific topology should help.
+
+If I reasonably succeed at Boolean AI, then other grammars (e.g. arithmetic)
+should be easier to develop into an narrow AI. I'll concentrate on an
+Arithmetic AI.
+
+Now how to connect the two? First-order logic and simple functions.
+With logic:<br>
+&npsp; +(x,y)  := x + y
+&npsp; eq(x,y) := x == y
+&npsp; &forall; x,y eq(+(x,y), +(y,x))
+
+### Development Order
+And I Gantt stan em.
+* narrow Boolean AI
+* narrow Arithmetic AI
+* first-order logic
+* simple functions
+* generalized grammars
+* uncertainty 
+
+From the above, much infrastructure must also be developed. Terminal I/O and
+simple web access. These are non-AI capabilities at first.
+
+API reasoning capabilities are next. However, visual sensing may be also
+required. The embodiment.
+
+Along the development time-line, a specific set of ADIs will be used to 
+test the API competencies. If a book reading ADI cannot competently 
+give a synopsis and a Q&amp;A session, then the base API is insufficient.
+Go back to jail. Do not pass go.
+
 
 <!-- ref -->
 [robot-sw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatSw.png
 [robot-hw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatLegged.png
+[robot-rnd]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatRnD.png
