@@ -63,11 +63,11 @@ These ideas belong to the big **U** rather than the little **u**.
 ### Base Competencies
 So what core areas of competencies should an API possess?
 I believe a starting minimum set of nearly instinctual competencies
-should include the foci listed in _Table 1_. Expect the list to be fluid.
+should include the loci listed in _Table 1_. Expect the list to be fluid.
 
 <table>
   <tr>
-    <th align=left>Focus</th>
+    <th align=left>Loci</th>
     <th align=left>Symbols, Relations, Operations, Functions, Expressions</th>
   </tr>
   <tr>
@@ -136,11 +136,11 @@ Again, the competencies will be derived from NNs (biologically inspired),
 not from any crafted rule-based system.
 
 Although semantics and reasoning are the ultimate goal for an API,
-I believe meaning and understanding will emerge from higher level foci,
+I believe meaning and understanding will emerge from higher level loci,
 and perhaps require embodiment. 
 However, the base processing should operate at the syntactic symbol and rules
 level, not simply pattern matching over a limited time window.
-That is, the base foci are generative,
+That is, the base loci are generative,
 and are only limited by memory and computation time,
 
 ### Reasoning Competencies
@@ -150,7 +150,7 @@ At least a synthetic mimic. A p-zombie.
 
 <table>
   <tr>
-    <th align=left>Focus</th>
+    <th align=left>Loci</th>
     <th align=left>Grammar, Language, Practical Thinking</th>
   </tr>
   <tr>
@@ -199,8 +199,8 @@ At least a synthetic mimic. A p-zombie.
   </tr>
 </table>
 
-For the Abstract Natural Language focus,
-and I assume also true for the Physics and Geometry foci,
+For the Abstract Natural Language loci,
+and I assume also true for the Physics and Geometry loci,
 an innate NN topology (structure) will evolve from design iterations.
 This innate language ability is obvious in nature. Chicks learn their
 song dialects from their bird parents.
@@ -385,6 +385,11 @@ And I Gantt stan em.
 1. uncertainty 
 1. reasoning
 
+# 2020.02.21
+* Run through pytorch 1.4 basic tutorials
+* Run through tensorflow 2.0 basic tutorials
+* Learn concepts of entropy and complexity
+* Learn basic graph theory
 
 <!-- ref -->
 [robot-sw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatSw.png
