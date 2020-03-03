@@ -388,8 +388,9 @@ And I Gantt stan em.
 # 2020.02.21
 * Run through pytorch 1.4 basic tutorials
 * Run through tensorflow 2.0 basic tutorials
-* Learn concepts of entropy and complexity
-* Learn basic graph theory
+* Learn concepts of entropy, information, and complexity theory
+* Learn basic graph theory (protractor, compass, straight edge :-)
+graphing)
 
 <!-- ref -->
 [robot-sw]: https://github.com/roadnarrows-robotics/ai/wiki/assets/images/RobotCatSw.png
